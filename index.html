@@ -1,0 +1,655 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="AstraFit AI is a futuristic smart fitness platform for personalized workouts, nutrition, analytics, wearable integrations, and wellness coaching."
+    />
+    <meta name="theme-color" content="#071016" />
+    <title>AstraFit AI | Smart Fitness Ecosystem</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="manifest" href="manifest.webmanifest" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header" data-header>
+      <nav class="nav-shell" aria-label="Primary navigation">
+        <a class="brand" href="#home" aria-label="AstraFit AI home">
+          <span class="brand-mark">A</span>
+          <span>AstraFit AI</span>
+        </a>
+
+        <button class="icon-button nav-toggle" type="button" aria-label="Open menu" data-nav-toggle>
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+
+        <div class="nav-links" data-nav-links>
+          <a href="#trainer">AI Trainer</a>
+          <a href="#workouts">Workouts</a>
+          <a href="#nutrition">Nutrition</a>
+          <a href="#dashboard">Dashboard</a>
+          <a href="#community">Community</a>
+        </div>
+
+        <div class="nav-actions">
+          <button class="theme-toggle" type="button" aria-label="Toggle theme" data-theme-toggle>
+            <span class="theme-icon">☾</span>
+          </button>
+        </div>
+      </nav>
+    </header>
+
+    <main id="main">
+      <section class="hero section" id="home">
+        <canvas class="hero-canvas" data-hero-canvas aria-hidden="true"></canvas>
+        <div class="hero-grid container">
+          <div class="hero-copy reveal">
+            <p class="eyebrow">AI-powered health, strength, nutrition, recovery</p>
+            <h1>Your intelligent fitness coach for every rep, meal, and milestone.</h1>
+            <p class="hero-lede">
+              AstraFit AI builds adaptive plans from your body metrics, goals, training history,
+              wearables, mood, sleep, and progress trends, then guides you with real-time coaching.
+            </p>
+            <div class="hero-actions">
+              <a class="button primary" href="#onboarding">Start Your Fitness Journey</a>
+              <a class="button secondary" href="#workouts">Generate AI Plan</a>
+            </div>
+            <div class="trust-row" aria-label="Platform highlights">
+              <span>4.9 coach rating</span>
+              <span>120k smart plans</span>
+              <span>99.9% uptime</span>
+            </div>
+          </div>
+
+          <div class="hero-visual reveal" aria-label="Animated AI fitness assistant preview">
+            <div class="assistant-orbit">
+              <div class="pulse-ring"></div>
+              <div class="fitness-avatar">
+                <div class="avatar-head"></div>
+                <div class="avatar-body"></div>
+                <div class="avatar-core"></div>
+                <div class="avatar-arm left"></div>
+                <div class="avatar-arm right"></div>
+                <div class="avatar-leg left"></div>
+                <div class="avatar-leg right"></div>
+              </div>
+            </div>
+            <div class="floating-card metric-card card-steps">
+              <span>Steps</span>
+              <strong>12,482</strong>
+              <small>+18% vs last week</small>
+            </div>
+            <div class="floating-card metric-card card-heart">
+              <span>Heart Rate</span>
+              <strong>126 bpm</strong>
+              <small>Zone 3 cardio</small>
+            </div>
+            <div class="floating-card metric-card card-recovery">
+              <span>Recovery</span>
+              <strong>91%</strong>
+              <small>Train heavy today</small>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section feature-strip" aria-label="Capabilities">
+        <div class="container strip-grid reveal">
+          <article>
+            <span class="feature-icon">⌁</span>
+            <h2>Adaptive Programs</h2>
+            <p>Strength, muscle gain, weight loss, cardio, yoga, HIIT, and calisthenics with rest-day logic.</p>
+          </article>
+          <article>
+            <span class="feature-icon">◌</span>
+            <h2>Computer Vision</h2>
+            <p>Webcam-ready posture and form correction workflows powered by MediaPipe-style tracking.</p>
+          </article>
+          <article>
+            <span class="feature-icon">◇</span>
+            <h2>Smart Recovery</h2>
+            <p>Sleep, stress, mood, hydration, and heart-rate signals become practical coaching nudges.</p>
+          </article>
+          <article>
+            <span class="feature-icon">▣</span>
+            <h2>Full Ecosystem</h2>
+            <p>Community, coaching tools, admin workflows, reports, notifications, and PWA support.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section onboarding" id="onboarding">
+        <div class="container split-layout">
+          <div class="section-copy reveal">
+            <p class="eyebrow">Personalization engine</p>
+            <h2>Tell the AI who you are. It builds the plan around you.</h2>
+            <p>
+              The onboarding model estimates BMI, calorie targets, training split, recovery days,
+              and coaching tone from profile data and goals.
+            </p>
+          </div>
+
+          <form class="ai-form reveal" data-plan-form>
+            <div class="form-grid">
+              <label>
+                Age
+                <input name="age" type="number" min="13" max="90" value="29" />
+              </label>
+              <label>
+                Gender
+                <select name="gender">
+                  <option>Female</option>
+                  <option>Male</option>
+                  <option>Non-binary</option>
+                  <option>Prefer not to say</option>
+                </select>
+              </label>
+              <label>
+                Height (cm)
+                <input name="height" type="number" min="120" max="230" value="172" />
+              </label>
+              <label>
+                Weight (kg)
+                <input name="weight" type="number" min="35" max="220" value="74" />
+              </label>
+              <label>
+                Goal
+                <select name="goal">
+                  <option>Muscle gain</option>
+                  <option>Weight loss</option>
+                  <option>Strength</option>
+                  <option>Endurance</option>
+                  <option>Mobility</option>
+                  <option>General wellness</option>
+                </select>
+              </label>
+              <label>
+                Experience
+                <select name="experience">
+                  <option>Beginner</option>
+                  <option selected>Intermediate</option>
+                  <option>Advanced</option>
+                </select>
+              </label>
+              <label>
+                Training mode
+                <select name="mode">
+                  <option>Gym</option>
+                  <option>Home</option>
+                  <option>Hybrid</option>
+                </select>
+              </label>
+              <label>
+                Days / week
+                <input name="days" type="range" min="2" max="6" value="4" data-days-range />
+                <span class="range-output"><span data-days-output>4</span> days</span>
+              </label>
+            </div>
+            <button class="button primary full" type="submit">Generate Adaptive Plan</button>
+            <div class="form-status" data-plan-status aria-live="polite">
+              Ready to generate your personalized plan.
+            </div>
+          </form>
+        </div>
+      </section>
+
+      <section class="section trainer" id="trainer">
+        <div class="container trainer-grid">
+          <div class="chat-panel reveal">
+            <div class="panel-header">
+              <div>
+                <p class="eyebrow">AI personal trainer</p>
+                <h2>Ask for real-time guidance.</h2>
+              </div>
+              <span class="status-pill">Live</span>
+            </div>
+            <div class="chat-window" data-chat-window aria-live="polite">
+              <div class="message ai">I’m Astra. Tell me your goal, available equipment, soreness, or mood.</div>
+              <div class="message user">I want a 35-minute fat-loss workout at home.</div>
+              <div class="message ai">Try 5 rounds: squats, pushups, mountain climbers, glute bridges, plank. Keep RPE 7/10.</div>
+            </div>
+            <form class="chat-input" data-chat-form>
+              <input
+                name="prompt"
+                type="text"
+                placeholder="Ask about workouts, nutrition, pain, form, or recovery"
+                aria-label="Ask the AI trainer"
+              />
+              <button class="icon-action" type="button" data-voice-button aria-label="Use voice assistant">♪</button>
+              <button class="button primary" type="submit">Send</button>
+            </form>
+          </div>
+
+          <div class="recommendation-card reveal" tabindex="-1" data-plan-card>
+            <h3>Your Generated Plan</h3>
+            <div class="plan-result" data-plan-result>
+              <p>Complete the profile to receive a tailored workout, macro, hydration, and recovery plan.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section workouts" id="workouts">
+        <div class="container">
+          <div class="section-heading reveal">
+            <p class="eyebrow">Smart workout generator</p>
+            <h2>Switch goals, equipment, difficulty, and schedule in seconds.</h2>
+          </div>
+
+          <div class="generator-shell reveal">
+            <div class="segmented" role="tablist" aria-label="Workout mode" data-workout-mode>
+              <button class="active" type="button" data-mode="Home">Home</button>
+              <button type="button" data-mode="Gym">Gym</button>
+              <button type="button" data-mode="Hybrid">Hybrid</button>
+            </div>
+            <div class="workout-controls">
+              <label>
+                Focus
+                <select data-workout-focus>
+                  <option>Strength</option>
+                  <option>Weight loss</option>
+                  <option>Muscle gain</option>
+                  <option>Cardio</option>
+                  <option>Yoga</option>
+                  <option>Calisthenics</option>
+                  <option>HIIT</option>
+                </select>
+              </label>
+              <label>
+                Schedule
+                <select data-workout-schedule>
+                  <option>Daily</option>
+                  <option selected>Weekly</option>
+                  <option>Monthly</option>
+                </select>
+              </label>
+              <label>
+                Difficulty
+                <select data-workout-difficulty>
+                  <option>Beginner</option>
+                  <option selected>Intermediate</option>
+                  <option>Advanced</option>
+                </select>
+              </label>
+              <button class="button secondary" type="button" data-build-workout>Build Routine</button>
+            </div>
+            <div class="routine-grid" data-routine-grid></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section library" id="library">
+        <div class="container">
+          <div class="section-heading reveal">
+            <p class="eyebrow">Exercise library</p>
+            <h2>Search movements with media-ready guidance and AI form notes.</h2>
+          </div>
+          <div class="library-controls reveal">
+            <input data-exercise-search type="search" placeholder="Search exercises" aria-label="Search exercises" />
+            <select data-muscle-filter aria-label="Filter by muscle group">
+              <option value="All">All muscles</option>
+              <option>Chest</option>
+              <option>Back</option>
+              <option>Legs</option>
+              <option>Core</option>
+              <option>Shoulders</option>
+            </select>
+            <select data-equipment-filter aria-label="Filter by equipment">
+              <option value="All">All equipment</option>
+              <option>Bodyweight</option>
+              <option>Dumbbells</option>
+              <option>Barbell</option>
+              <option>Machine</option>
+              <option>Mat</option>
+            </select>
+          </div>
+          <div class="exercise-grid reveal" data-exercise-grid></div>
+          <div class="camera-lab reveal">
+            <div>
+              <p class="eyebrow">AI form correction</p>
+              <h3>Webcam posture analyzer</h3>
+              <p>
+                Start the camera or run a simulated scan to receive form, balance, and injury-prevention cues.
+              </p>
+            </div>
+            <div class="camera-stage">
+              <video data-camera-video autoplay playsinline muted></video>
+              <canvas data-pose-canvas width="360" height="240" aria-label="Posture analysis overlay"></canvas>
+              <div class="camera-placeholder" data-camera-placeholder>Camera preview</div>
+            </div>
+            <div class="action-row">
+              <button class="button secondary" type="button" data-start-camera>Start Camera</button>
+              <button class="button primary" type="button" data-run-form-scan>Run Form Scan</button>
+            </div>
+            <div class="insight-box" data-form-feedback>
+              Form feedback will appear here after a scan.
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section nutrition" id="nutrition">
+        <div class="container nutrition-grid">
+          <div class="section-copy reveal">
+            <p class="eyebrow">Nutrition and diet planner</p>
+            <h2>AI meal plans with calories, macros, hydration, and diet preferences.</h2>
+            <p>
+              Choose vegan, vegetarian, keto, or custom rules. Food scanning and micronutrient
+              recognition can be wired to image AI APIs in production.
+            </p>
+            <div class="diet-tabs" data-diet-tabs>
+              <button class="active" type="button" data-diet="Balanced">Balanced</button>
+              <button type="button" data-diet="Vegetarian">Vegetarian</button>
+              <button type="button" data-diet="Vegan">Vegan</button>
+              <button type="button" data-diet="Keto">Keto</button>
+            </div>
+            <form class="food-search" data-food-form>
+              <label>
+                Food or meal name
+                <input
+                  type="search"
+                  name="food"
+                  list="food-suggestions"
+                  placeholder="Try: chicken rice, paneer, banana, oats"
+                  aria-label="Enter a food or meal name"
+                />
+              </label>
+              <label>
+                Amount
+                <div class="amount-row">
+                  <input type="number" name="amount" min="0.25" max="10" step="0.25" value="1" aria-label="Food amount" />
+                  <select name="unit" aria-label="Food amount unit">
+                    <option value="serving">serving</option>
+                    <option value="gram">grams</option>
+                    <option value="bowl">bowl</option>
+                    <option value="plate">plate</option>
+                    <option value="cup">cup</option>
+                    <option value="piece">piece</option>
+                  </select>
+                </div>
+              </label>
+              <datalist id="food-suggestions">
+                <option value="Chicken rice bowl"></option>
+                <option value="Paneer curry"></option>
+                <option value="Banana"></option>
+                <option value="Oats"></option>
+                <option value="Egg omelette"></option>
+                <option value="Dal rice"></option>
+                <option value="Protein shake"></option>
+              </datalist>
+              <button class="button primary" type="submit">Analyze Food</button>
+            </form>
+          </div>
+          <div class="meal-card reveal">
+            <div class="calorie-ring" data-calorie-ring>
+              <span data-calories>2,250</span>
+              <small>daily kcal</small>
+            </div>
+            <div class="macro-list" data-macro-list></div>
+            <div class="water-tracker">
+              <span>Water</span>
+              <div class="water-bar"><i data-water-fill></i></div>
+              <button class="icon-action" type="button" data-water-button aria-label="Add glass of water">+</button>
+            </div>
+            <div class="meal-plan" data-meal-plan></div>
+            <div class="food-result" data-food-result>
+              <h3>Food nutrition lookup</h3>
+              <p>Enter a food or meal name to see calories, protein, carbs, and fats.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section dashboard" id="dashboard">
+        <div class="container">
+          <div class="section-heading reveal">
+            <p class="eyebrow">Progress tracking dashboard</p>
+            <h2>Analytics that translate effort into decisions.</h2>
+          </div>
+          <div class="dashboard-grid reveal">
+            <article class="stat-card">
+              <span>Weight</span>
+              <strong data-weight-output>74.0 kg</strong>
+              <small data-weight-note>From your profile</small>
+            </article>
+            <article class="stat-card">
+              <span>BMI</span>
+              <strong data-bmi-output>25.0</strong>
+              <small data-bmi-note>Update profile for precision</small>
+            </article>
+            <article class="stat-card">
+              <span>Calories Burned</span>
+              <strong data-calories-burned-output>18,420</strong>
+              <small data-calories-burned-note>Monthly estimate</small>
+            </article>
+            <article class="stat-card">
+              <span>Workout Streak</span>
+              <strong data-streak-output>16 days</strong>
+              <small data-streak-note>Based on weekly plan</small>
+            </article>
+            <div class="chart-card wide">
+              <div class="card-title">
+                <h3>Your Profile Summary</h3>
+                <span data-profile-readiness>Ready</span>
+              </div>
+              <p data-dashboard-insight>
+                Generate an adaptive plan to update this dashboard from your age, height, weight, goal,
+                experience level, and weekly training schedule.
+              </p>
+            </div>
+            <div class="chart-card wide">
+              <div class="card-title">
+                <h3>Performance Trend</h3>
+                <span data-forecast-output>AI forecast +7%</span>
+              </div>
+              <canvas data-line-chart height="220" aria-label="Progress trend chart"></canvas>
+            </div>
+            <div class="chart-card">
+              <div class="card-title">
+                <h3>Training Split</h3>
+                <span>Weekly</span>
+              </div>
+              <canvas data-donut-chart height="220" aria-label="Training split chart"></canvas>
+            </div>
+            <div class="chart-card action-card">
+              <div class="card-title">
+                <h3>AI Weekly Report</h3>
+                <span data-report-status>Ready</span>
+              </div>
+              <p data-report-text>
+                Generate a plain-language summary from workouts, hydration, sleep, calories, and recovery.
+              </p>
+              <button class="button primary full" type="button" data-generate-report>Generate Report</button>
+            </div>
+            <div class="chart-card action-card">
+              <div class="card-title">
+                <h3>Smart Reminder</h3>
+                <span data-reminder-status>Off</span>
+              </div>
+              <label>
+                Reminder time
+                <input type="time" value="18:30" data-reminder-time />
+              </label>
+              <button class="button secondary full" type="button" data-set-reminder>Set Reminder</button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section integrations">
+        <div class="container split-layout">
+          <div class="section-copy reveal">
+            <p class="eyebrow">Wearables and health</p>
+            <h2>Connect Apple Health, Google Fit, Fitbit, and smartwatches.</h2>
+            <p>
+              Heart rate, sleep, steps, HRV, menstrual health, blood oxygen, and workout history
+              feed into smarter recommendations and injury prevention.
+            </p>
+          </div>
+          <div class="integration-grid reveal" data-integration-grid>
+            <button type="button" data-device="Apple Health">Apple Health</button>
+            <button type="button" data-device="Google Fit">Google Fit</button>
+            <button type="button" data-device="Fitbit">Fitbit</button>
+            <button type="button" data-device="Garmin">Garmin</button>
+            <button type="button" data-device="Oura">Oura</button>
+            <button type="button" data-device="WHOOP">WHOOP</button>
+            <div class="insight-box integration-result" data-integration-result>
+              Select a device to connect health metrics.
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section ai-features">
+        <div class="container">
+          <div class="section-heading reveal">
+            <p class="eyebrow">Advanced AI intelligence</p>
+            <h2>Insights beyond workouts.</h2>
+          </div>
+          <div class="feature-cards reveal">
+            <article>
+              <h3>Predictive goals</h3>
+              <p>Forecasts realistic weight, strength, endurance, and mobility milestones.</p>
+              <button class="button secondary full" type="button" data-ai-action="goals">Forecast Goals</button>
+            </article>
+            <article>
+              <h3>Injury prevention</h3>
+              <p>Flags fatigue, asymmetry, overuse, and missing mobility work before issues compound.</p>
+              <button class="button secondary full" type="button" data-ai-action="injury">Check Risk</button>
+            </article>
+            <article>
+              <h3>Mood analysis</h3>
+              <p>Adapts intensity from stress, sleep, mood check-ins, and recovery signals.</p>
+              <button class="button secondary full" type="button" data-ai-action="mood">Analyze Mood</button>
+            </article>
+            <article>
+              <h3>Posture AI</h3>
+              <p>Webcam posture scoring with squat, pushup, plank, deadlift, and yoga alignment cues.</p>
+              <button class="button secondary full" type="button" data-ai-action="posture">Score Posture</button>
+            </article>
+          </div>
+          <div class="insight-box reveal" data-ai-output>
+            Choose an AI tool to generate an insight.
+          </div>
+        </div>
+      </section>
+
+      <section class="section community" id="community">
+        <div class="container community-grid">
+          <div class="section-copy reveal">
+            <p class="eyebrow">Community and gamification</p>
+            <h2>Motivation becomes social, measurable, and rewarding.</h2>
+            <p>
+              Forum discussions, live group workouts, transformation galleries, friend challenges,
+              leaderboards, XP, achievements, rewards, and streak milestones.
+            </p>
+          </div>
+          <div class="leaderboard reveal">
+            <div class="card-title">
+              <h3>Weekly Challenge</h3>
+              <span>12h left</span>
+            </div>
+            <ol>
+              <li><span>Mira</span><strong>9,840 XP</strong></li>
+              <li><span>Arjun</span><strong>8,770 XP</strong></li>
+              <li><span>Sandy</span><strong>8,210 XP</strong></li>
+              <li><span>Nia</span><strong>7,990 XP</strong></li>
+            </ol>
+            <div class="badges">
+              <span>30-day streak</span>
+              <span>Hydration hero</span>
+              <span>Core master</span>
+            </div>
+            <div class="action-row community-actions">
+              <button class="button primary" type="button" data-join-challenge>Join Challenge</button>
+              <button class="button secondary" type="button" data-share-progress>Share Progress</button>
+            </div>
+            <div class="insight-box" data-community-status>
+              Join the weekly challenge to earn XP and unlock badges.
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section admin">
+        <div class="container admin-grid reveal">
+          <div>
+            <p class="eyebrow">Admin dashboard</p>
+            <h2>Manage the full platform from one command center.</h2>
+            <p>
+              User profiles, workouts, diets, AI recommendation rules, CMS content,
+              analytics, trainer schedules, and blog publishing.
+            </p>
+          </div>
+          <div class="admin-console">
+            <div class="console-row"><span>Users managed</span><strong>124,880</strong></div>
+            <div class="console-row"><span>Plans generated</span><strong>3.4M</strong></div>
+            <div class="console-row"><span>Weekly reports</span><strong>28,400</strong></div>
+            <div class="console-row"><span>AI content queue</span><strong>42 drafts</strong></div>
+            <div class="admin-actions">
+              <button class="button secondary" type="button" data-admin-action="users">Sync Users</button>
+              <button class="button secondary" type="button" data-admin-action="content">Publish Blog</button>
+              <button class="button primary" type="button" data-admin-action="rules">Refresh AI Rules</button>
+            </div>
+            <div class="insight-box" data-admin-log>
+              Admin activity log is ready.
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section tech-stack">
+        <div class="container">
+          <div class="section-heading reveal">
+            <p class="eyebrow">Production stack</p>
+            <h2>Built to scale into a real SaaS platform.</h2>
+          </div>
+          <div class="stack-grid reveal">
+            <span>React / Next.js</span>
+            <span>Tailwind CSS</span>
+            <span>Node / Express</span>
+            <span>MongoDB / PostgreSQL</span>
+            <span>OpenAI API</span>
+            <span>TensorFlow</span>
+            <span>MediaPipe</span>
+            <span>Firebase / Auth0</span>
+            <span>Vercel / AWS</span>
+            <span>JWT / OAuth</span>
+            <span>PWA Offline</span>
+            <span>SEO Optimized</span>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <a class="brand" href="#home">
+          <span class="brand-mark">A</span>
+          <span>AstraFit AI</span>
+        </a>
+        <p>Next-generation AI fitness, nutrition, wellness, and community intelligence.</p>
+        <div class="footer-links">
+          <a href="#library">Exercise Library</a>
+          <a href="#dashboard">Reports</a>
+          <a href="#trainer">AI Support</a>
+        </div>
+      </div>
+    </footer>
+
+    <div class="toast" data-toast role="status" aria-live="polite"></div>
+
+    <script src="app.js" defer></script>
+  </body>
+</html>

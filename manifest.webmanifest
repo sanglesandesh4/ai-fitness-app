@@ -1,0 +1,16 @@
+{
+  "name": "AstraFit AI",
+  "short_name": "AstraFit",
+  "description": "AI-powered fitness, nutrition, wellness, and analytics platform.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#071016",
+  "theme_color": "#071016",
+  "icons": [
+    {
+      "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 192 192'%3E%3Crect width='192' height='192' rx='36' fill='%2341f0c2'/%3E%3Cpath d='M96 31 158 160h-29l-12-27H75l-12 27H34L96 31Zm0 46-14 32h28L96 77Z' fill='%2307131a'/%3E%3C/svg%3E",
+      "sizes": "192x192",
+      "type": "image/svg+xml"
+    }
+  ]
+}
